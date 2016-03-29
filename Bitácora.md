@@ -2,3 +2,4 @@
 - 18 Marzo 2016 Primer entrevista con el cliente.
 - 22 Marzo 2016 Reunión del equipo para formular las preguntas para la segunda entrevista y realización del cuestionario. 
 - 22 Marzo 2016 Se subió el cuestionario completo y el documento de la primer entrevista con el cliente.
+- 29 Marzo 2016 Reunión del equipo para reformular las preguntas de la segunda entrevista a realizar. Comenzamos a completar el SRS.
