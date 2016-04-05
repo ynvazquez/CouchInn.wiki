@@ -1,10 +1,7 @@
-Welcome to the CouchInn wiki!
-
-
-
+Bienvenido a la wiki del proyecto CouchInn.
 Grupo 20
 
-Integrantes:
+Equipo de desarrollo de RAY Group:
 * Yamila Vazquez.
 * Anahí Rivera.
 * Rosa Canal Odicio.
