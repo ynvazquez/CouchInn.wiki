@@ -6,3 +6,4 @@
 - 1 de abril del 2016 tuvimos la segunda entrevista con el cliente en donde nos aclaro algunas detalles.
 - 4 Abril 2016 Reunión para finalizar el documento SRS
 - 6 Abril 2016 Se subió el SRS y el documento de la segunda entrevista
+- 7 Abril 2016 Reunión del equipo para definir funcionalidades y realizar DER.
