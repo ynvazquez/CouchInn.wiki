@@ -8,4 +8,5 @@
 - 6 Abril 2016 Se subió el SRS y el documento de la segunda entrevista
 - 7 Abril 2016 Reunión del equipo para definir funcionalidades y realizar DER.
 - 15 Abril 2016 Reunion del equipo para concluir detalles con respecto a la historia de usuarios y el DER.Reunion con el cliente.
-- 21 Abril 2016 Se subió el DiagramaER y la Pila de productos en PivotalTracker.
+- 21 Abril 2016 Se subió el Diagrama ER y la Pila de productos en PivotalTracker.
+- 25 de Abril Reunión para comenzar el documento de Planificación
