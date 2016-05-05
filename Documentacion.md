@@ -16,4 +16,4 @@
 - Pila de Producto (en PivotalTracker)
 
 ### Entrega 3
-- [PGP rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/PGP-2016.doc)
+- [PGP rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/PGP_ver1.doc)
