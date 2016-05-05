@@ -14,3 +14,6 @@
 ### Entrega 2
 - [Diseño de Datos] (https://github.com/ynvazquez/CouchInn/blob/master/docs/DiagramaER-ver1(2).doc)
 - Pila de Producto (en PivotalTracker)
+
+### Entrega 3
+- [PGP rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/PGP-2016.doc)
