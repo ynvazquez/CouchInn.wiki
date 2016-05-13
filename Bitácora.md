@@ -11,3 +11,4 @@
 - 21 Abril 2016 Se subió el Diagrama ER y la Pila de productos en PivotalTracker.
 - 25 de Abril Reunión para comenzar el documento de Planificación
 - 5 de Mayo Se subió el PGP.
+- 10 de Mayo Reunión del equipo para comenzar con los documentos de Riesgos y Diseño de Interfaces.
