@@ -19,4 +19,4 @@
 - [PGP rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/PGP_ver1.doc)
 
 ### Entrega 4
-- [Riesgos rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/Riesgos.doc)
+- [Riesgos rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/Riesgos_ver1.doc)
