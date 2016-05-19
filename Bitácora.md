@@ -12,3 +12,4 @@
 - 25 de Abril Reunión para comenzar el documento de Planificación
 - 5 de Mayo Se subió el PGP.
 - 10 de Mayo Reunión del equipo para comenzar con los documentos de Riesgos y Diseño de Interfaces.
+- 19 de Mayo Se subieron los documentos de Diseño de Interfaz y Tratamiento de Riesgos
