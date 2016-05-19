@@ -20,3 +20,4 @@
 
 ### Entrega 4
 - [Riesgos rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/Riesgos_ver1.doc)
+- [Interfaces rev1.0] (https://github.com/ynvazquez/CouchInn/blob/master/docs/Interfaces_v1.docx)
