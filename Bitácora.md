@@ -15,3 +15,4 @@
 - 19 de Mayo Se subieron los documentos de Diseño de Interfaz y Tratamiento de Riesgos
 - 20 de Mayo Reunión de Planificación del 1er Sprint y comienzo del mismo.
 - 31 de Mayo Reunión del equipo de desarrollo
+- 2 de Junio Reunión del equipo para testear funcionalidades.
