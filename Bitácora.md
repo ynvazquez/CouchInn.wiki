@@ -17,3 +17,5 @@
 - 31 de Mayo Reunión del equipo de desarrollo
 - 2 de Junio Reunión del equipo para testear funcionalidades.
 - 3 de Junio Reunión del equipo para finalizar con las historias de usuario seleccionadas.
+- 4 de Junio Primer Demo
+- 10 de Junio Planificación del segundo Sprint
