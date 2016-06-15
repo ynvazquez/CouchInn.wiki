@@ -19,3 +19,4 @@
 - 3 de Junio Reunión del equipo para finalizar con las historias de usuario seleccionadas.
 - 4 de Junio Primer Demo
 - 10 de Junio Planificación del segundo Sprint
+- 15 de Junio Reunión del equipo
