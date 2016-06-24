@@ -20,3 +20,6 @@
 - 4 de Junio Primer Demo
 - 10 de Junio Planificación del segundo Sprint
 - 15 de Junio Reunión del equipo
+- 21 de Junio Reunión del equipo
+- 23 de Junio Reunión del equipo para testear funcionalidades
+- 24 de Junio Segunda Demo
