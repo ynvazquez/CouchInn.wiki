@@ -9,4 +9,4 @@ Equipo de desarrollo de RAY Group:
 
 Sprint 1: Scrum Master > Yamila Vazquez
 Sprint 2: Scrum Master > Rosa Odicio
-Sprint 3: -
+Sprint 3: Scrum Master > Anahí Rivera
