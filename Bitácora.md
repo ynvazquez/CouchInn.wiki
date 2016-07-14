@@ -23,3 +23,4 @@
 - 21 de Junio Reunión del equipo
 - 23 de Junio Reunión del equipo para testear funcionalidades
 - 24 de Junio Segunda Demo
+- 13 de Julio Reunión del Equipo
